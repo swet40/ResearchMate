@@ -14,7 +14,7 @@ Key features
 - Simple React UI for uploads and multi-turn Q&A
 - Tests covering ingestion, retrieval, agent decisions, and generation (mocked)
 
-Architecture
+<!-- Architecture
 
 ```mermaid
 flowchart LR
@@ -33,7 +33,7 @@ flowchart LR
 	Agent -->|generate_answer (grounded)| Gemini[Gemini LLM (optional)]
 	Gemini -->|answer| Agent
 	Agent -->|response| BE --> FE --> U
-```
+``` -->
 
 Tech stack
 - Frontend: React + Vite
