@@ -14,27 +14,6 @@ Key features
 - Simple React UI for uploads and multi-turn Q&A
 - Tests covering ingestion, retrieval, agent decisions, and generation (mocked)
 
-<!-- Architecture
-
-```mermaid
-flowchart LR
-	U[User]
-	U -->|uploads PDFs| FE[Frontend (Vite + React)]
-	FE --> |POST /files/upload| BE(FastAPI Backend)
-	BE -->|save PDFs| UploadDir[(backend/data/uploads)]
-	BE -->|extract & chunk| Ingest[Ingestion]
-	Ingest -->|embed chunks| Emb[Embeddings (local)]
-	Emb -->|store vectors| Chroma[ChromaDB]
-	U -->|ask question| FE
-	FE -->|POST /qa/ask| BE
-	BE -->|agent decision| Agent
-	Agent -->|retrieve_documents| Chroma
-	Chroma -->|top-k chunks| Agent
-	Agent -->|generate_answer (grounded)| Gemini[Gemini LLM (optional)]
-	Gemini -->|answer| Agent
-	Agent -->|response| BE --> FE --> U
-``` -->
-
 Tech stack
 - Frontend: React + Vite
 - Backend: Python 3.10+, FastAPI, Uvicorn
